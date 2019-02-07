@@ -1,4 +1,4 @@
-  `"engines": {
+  "engines": {
     "node": "8.10.0",
     "npm": "5.7.1"
   },
@@ -24,4 +24,4 @@
     "babel-loader": "^8.0.4",
     "webpack": "^4.20.2",
     "webpack-cli": "^3.1.2"
-  }`
+  }
